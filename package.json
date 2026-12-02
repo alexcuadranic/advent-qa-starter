@@ -1,0 +1,16 @@
+{
+  "name": "advent-qa-starter",
+  "private": true,
+  "description": "Starter project for the technical days of the QA Advent Calendar.",
+  "scripts": {
+    "test": "playwright test",
+    "test:headed": "playwright test --headed"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "devDependencies": {
+    "@playwright/test": "1.65.2",
+    "@types/node": "^24.0.0"
+  }
+}
